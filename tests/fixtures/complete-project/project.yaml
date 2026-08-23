@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "client": {
+    "id": "QDZ-001",
+    "major": "Information Management",
+    "school": "Qingdao University"
+  },
+  "timeline": {
+    "deadlines": {
+      "submission": "2026-12-31"
+    }
+  },
+  "school": {
+    "template": "sources/school-template.docx",
+    "requirements": []
+  },
+  "topic": {
+    "title": "Graduation Project Management System",
+    "background": "",
+    "objectives": [],
+    "questions": []
+  },
+  "research": {
+    "materials": [
+      {
+        "id": "fixture-format-rules",
+        "path": "sources/format-requirements/fixture-rules.txt",
+        "reference": "",
+        "state": "verified",
+        "used_in_output": true
+      }
+    ],
+    "data_sources": []
+  },
+  "system": {
+    "requested_stack": [],
+    "default_stack": [
+      "Vue 3",
+      "Spring Boot",
+      "MySQL"
+    ]
+  },
+  "generation": {
+    "language": "zh-CN",
+    "track_changes": false
+  },
+  "confirmations": {
+    "topic_scope": {
+      "actor": "fixture-client",
+      "decision": "confirmed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": "Synthetic fixture confirmation."
+    },
+    "overall_solution": {
+      "actor": "fixture-client",
+      "decision": "confirmed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": "Synthetic fixture confirmation."
+    },
+    "requirements_database": {
+      "actor": "fixture-client",
+      "decision": "confirmed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": "Synthetic fixture confirmation."
+    },
+    "system_status": {
+      "actor": "fixture-client",
+      "decision": "confirmed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": "Synthetic fixture confirmation."
+    },
+    "formal_word": {
+      "actor": "fixture-client",
+      "decision": "confirmed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": "Synthetic fixture confirmation."
+    },
+    "final_delivery": {
+      "actor": "fixture-client",
+      "decision": "confirmed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": "Synthetic fixture confirmation."
+    }
+  }
+}

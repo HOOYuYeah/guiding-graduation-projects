@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "candidate_manifest_path": "qa/candidate-manifest.json",
+  "candidate_manifest_sha256": "163db6050863655f0a216437b66c8c452688af8b711ea0c136271b897380c55a",
+  "checked_mappings": [
+    {
+      "dimension": "research_questions",
+      "name": "fixture research_questions mapping",
+      "status": "matched"
+    },
+    {
+      "dimension": "methods",
+      "name": "fixture methods mapping",
+      "status": "matched"
+    },
+    {
+      "dimension": "roles",
+      "name": "fixture roles mapping",
+      "status": "matched"
+    },
+    {
+      "dimension": "functions",
+      "name": "fixture functions mapping",
+      "status": "matched"
+    },
+    {
+      "dimension": "entities",
+      "name": "fixture entities mapping",
+      "status": "matched"
+    },
+    {
+      "dimension": "screenshots",
+      "name": "fixture screenshots mapping",
+      "status": "matched"
+    },
+    {
+      "dimension": "tests",
+      "name": "fixture tests mapping",
+      "status": "matched"
+    },
+    {
+      "dimension": "results",
+      "name": "fixture results mapping",
+      "status": "matched"
+    },
+    {
+      "dimension": "limitations",
+      "name": "fixture limitations mapping",
+      "status": "matched"
+    },
+    {
+      "dimension": "conclusions",
+      "name": "fixture conclusions mapping",
+      "status": "matched"
+    }
+  ],
+  "issues": [],
+  "checked_at": "2026-08-23T00:00:00+08:00"
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "candidate_manifest_path": "qa/candidate-manifest.json",
+  "candidate_manifest_sha256": "163db6050863655f0a216437b66c8c452688af8b711ea0c136271b897380c55a",
+  "commands": [
+    "python3 -m unittest discover -s tests"
+  ],
+  "environment": {
+    "runtime": "synthetic fixture"
+  },
+  "system_version": "v0.1.0",
+  "results": [
+    {
+      "category": "database_initialization",
+      "name": "fixture database_initialization",
+      "executed": true,
+      "status": "passed",
+      "evidence_references": [
+        "qa/evidence/system-test.txt"
+      ]
+    },
+    {
+      "category": "application_startup",
+      "name": "fixture application_startup",
+      "executed": true,
+      "status": "passed",
+      "evidence_references": [
+        "qa/evidence/system-test.txt"
+      ]
+    },
+    {
+      "category": "core_workflows",
+      "name": "fixture core_workflows",
+      "executed": true,
+      "status": "passed",
+      "evidence_references": [
+        "qa/evidence/system-test.txt"
+      ]
+    }
+  ],
+  "evidence_references": [
+    {
+      "path": "qa/evidence/system-test.txt",
+      "sha256": "c7853faeb9c21da46f8837a0d76afda2c7db402bf4352f9c7de1535bf0359908"
+    }
+  ],
+  "known_limitations": []
+}

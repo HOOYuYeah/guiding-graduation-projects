@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "candidate_manifest_path": "qa/candidate-manifest.json",
+  "candidate_manifest_sha256": "163db6050863655f0a216437b66c8c452688af8b711ea0c136271b897380c55a",
+  "document": "documents/论文正式版.docx",
+  "document_sha256": "769f5bccd565565ac1256d9bc4be70b418fd8c7ba335917c1ac85c503217919c",
+  "format_profile_sha256": "59ea328b5a89689451ab00feb3170d970a4d3cec305acef583e9cdad9dbf6d34",
+  "profile_version": "v0.1.0",
+  "page_count": 1,
+  "inspected_pages": [
+    1
+  ],
+  "zoom_percent": 100,
+  "checked_at": "2026-08-23T00:00:00+08:00",
+  "issues": []
+}

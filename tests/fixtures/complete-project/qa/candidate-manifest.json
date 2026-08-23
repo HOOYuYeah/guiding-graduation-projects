@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "candidate_version": "v0.1.0",
+  "artifacts": {
+    "formal_document": {
+      "path": "documents/论文正式版.docx",
+      "sha256": "769f5bccd565565ac1256d9bc4be70b418fd8c7ba335917c1ac85c503217919c",
+      "version": "v0.1.0"
+    },
+    "system": {
+      "path": "system",
+      "sha256": "245d2c59a89bf84ea8f576f8380c97f8a4c160c6a1f062b1c10bb4c9e035aa44",
+      "version": "v0.1.0"
+    },
+    "format_profile": {
+      "path": "planning/word-format-profile.yaml",
+      "sha256": "59ea328b5a89689451ab00feb3170d970a4d3cec305acef583e9cdad9dbf6d34",
+      "version": "v0.1.0"
+    },
+    "template": {
+      "path": "sources/school-template.docx",
+      "sha256": "769f5bccd565565ac1256d9bc4be70b418fd8c7ba335917c1ac85c503217919c",
+      "version": "fixture-2026-08-23"
+    }
+  }
+}

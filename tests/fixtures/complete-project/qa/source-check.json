@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "candidate_manifest_path": "qa/candidate-manifest.json",
+  "candidate_manifest_sha256": "163db6050863655f0a216437b66c8c452688af8b711ea0c136271b897380c55a",
+  "checked_sources": [
+    {
+      "id": "fixture-format-rules",
+      "source": "fixture format rules",
+      "state": "verified",
+      "reference": "sources/format-requirements/fixture-rules.txt",
+      "used_in_output": true,
+      "sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584"
+    }
+  ],
+  "unusable_sources": [],
+  "checked_at": "2026-08-23T00:00:00+08:00"
+}

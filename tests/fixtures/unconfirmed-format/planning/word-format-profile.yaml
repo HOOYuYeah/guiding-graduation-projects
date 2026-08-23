@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "profile_version": "v0.1.0",
+  "source_template_path": "sources/school-template.docx",
+  "source_template_sha256": "769f5bccd565565ac1256d9bc4be70b418fd8c7ba335917c1ac85c503217919c",
+  "source_template_version": "fixture-2026-08-23",
+  "applicable_scope": {
+    "school": "Qingdao University",
+    "college": null,
+    "major": "Information Management",
+    "academic_year": "2026"
+  },
+  "confirmed": false,
+  "confirmed_at": null,
+  "confirmed_by": null,
+  "rules": {
+    "page": {
+      "state": "verified",
+      "items": [
+        {
+          "field": "page.fixture_rule",
+          "value": "synthetic verified fixture value",
+          "source_path": "sources/format-requirements/fixture-rules.txt",
+          "source_sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584",
+          "locator": "page",
+          "applicable_scope": {
+            "section": "page"
+          },
+          "state": "verified"
+        }
+      ]
+    },
+    "typography": {
+      "state": "verified",
+      "items": [
+        {
+          "field": "typography.fixture_rule",
+          "value": "synthetic verified fixture value",
+          "source_path": "sources/format-requirements/fixture-rules.txt",
+          "source_sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584",
+          "locator": "typography",
+          "applicable_scope": {
+            "section": "typography"
+          },
+          "state": "verified"
+        }
+      ]
+    },
+    "paragraphs": {
+      "state": "verified",
+      "items": [
+        {
+          "field": "paragraphs.fixture_rule",
+          "value": "synthetic verified fixture value",
+          "source_path": "sources/format-requirements/fixture-rules.txt",
+          "source_sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584",
+          "locator": "paragraphs",
+          "applicable_scope": {
+            "section": "paragraphs"
+          },
+          "state": "verified"
+        }
+      ]
+    },
+    "headings": {
+      "state": "verified",
+      "items": [
+        {
+          "field": "headings.fixture_rule",
+          "value": "synthetic verified fixture value",
+          "source_path": "sources/format-requirements/fixture-rules.txt",
+          "source_sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584",
+          "locator": "headings",
+          "applicable_scope": {
+            "section": "headings"
+          },
+          "state": "verified"
+        }
+      ]
+    },
+    "sections": {
+      "state": "verified",
+      "items": [
+        {
+          "field": "sections.fixture_rule",
+          "value": "synthetic verified fixture value",
+          "source_path": "sources/format-requirements/fixture-rules.txt",
+          "source_sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584",
+          "locator": "sections",
+          "applicable_scope": {
+            "section": "sections"
+          },
+          "state": "verified"
+        }
+      ]
+    },
+    "headers_footers": {
+      "state": "verified",
+      "items": [
+        {
+          "field": "headers_footers.fixture_rule",
+          "value": "synthetic verified fixture value",
+          "source_path": "sources/format-requirements/fixture-rules.txt",
+          "source_sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584",
+          "locator": "headers_footers",
+          "applicable_scope": {
+            "section": "headers_footers"
+          },
+          "state": "verified"
+        }
+      ]
+    },
+    "toc": {
+      "state": "verified",
+      "items": [
+        {
+          "field": "toc.fixture_rule",
+          "value": "synthetic verified fixture value",
+          "source_path": "sources/format-requirements/fixture-rules.txt",
+          "source_sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584",
+          "locator": "toc",
+          "applicable_scope": {
+            "section": "toc"
+          },
+          "state": "verified"
+        }
+      ]
+    },
+    "abstracts": {
+      "state": "verified",
+      "items": [
+        {
+          "field": "abstracts.fixture_rule",
+          "value": "synthetic verified fixture value",
+          "source_path": "sources/format-requirements/fixture-rules.txt",
+          "source_sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584",
+          "locator": "abstracts",
+          "applicable_scope": {
+            "section": "abstracts"
+          },
+          "state": "verified"
+        }
+      ]
+    },
+    "figures_tables_formulas": {
+      "state": "verified",
+      "items": [
+        {
+          "field": "figures_tables_formulas.fixture_rule",
+          "value": "synthetic verified fixture value",
+          "source_path": "sources/format-requirements/fixture-rules.txt",
+          "source_sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584",
+          "locator": "figures_tables_formulas",
+          "applicable_scope": {
+            "section": "figures_tables_formulas"
+          },
+          "state": "verified"
+        }
+      ]
+    },
+    "citations": {
+      "state": "verified",
+      "items": [
+        {
+          "field": "citations.fixture_rule",
+          "value": "synthetic verified fixture value",
+          "source_path": "sources/format-requirements/fixture-rules.txt",
+          "source_sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584",
+          "locator": "citations",
+          "applicable_scope": {
+            "section": "citations"
+          },
+          "state": "verified"
+        }
+      ]
+    },
+    "references": {
+      "state": "verified",
+      "items": [
+        {
+          "field": "references.fixture_rule",
+          "value": "synthetic verified fixture value",
+          "source_path": "sources/format-requirements/fixture-rules.txt",
+          "source_sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584",
+          "locator": "references",
+          "applicable_scope": {
+            "section": "references"
+          },
+          "state": "verified"
+        }
+      ]
+    },
+    "appendices": {
+      "state": "verified",
+      "items": [
+        {
+          "field": "appendices.fixture_rule",
+          "value": "synthetic verified fixture value",
+          "source_path": "sources/format-requirements/fixture-rules.txt",
+          "source_sha256": "b732e92ff7174709f949b0a2c46a2cd9e299eb51439772c82a04d5f35596d584",
+          "locator": "appendices",
+          "applicable_scope": {
+            "section": "appendices"
+          },
+          "state": "verified"
+        }
+      ]
+    }
+  },
+  "conflicts": [],
+  "conflict_resolutions": []
+}

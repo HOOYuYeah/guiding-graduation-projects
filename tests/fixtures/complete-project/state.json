@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "current_stage": 7,
+  "stages": {
+    "intake": {
+      "status": "passed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": ""
+    },
+    "topic": {
+      "status": "passed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": ""
+    },
+    "solution": {
+      "status": "passed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": ""
+    },
+    "system": {
+      "status": "passed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": ""
+    },
+    "word": {
+      "status": "passed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": ""
+    },
+    "consistency": {
+      "status": "passed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": ""
+    },
+    "delivery": {
+      "status": "passed",
+      "confirmed_at": "2026-08-23T00:00:00+08:00",
+      "notes": ""
+    }
+  }
+}
